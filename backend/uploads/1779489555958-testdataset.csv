@@ -1,0 +1,10 @@
+identifier,name,email,phone,branch,year,batch,defaultPassword,role
+CS001,Rahul Sharma,rahul@gmail.com,9876543210,CSE,3,,Pass123,student
+CS002,Priya Patel,priya@gmail.com,9876543211,CSE,2,,Pass123,student
+CS003,Arjun Mehta,arjun@gmail.com,9876543215,CSE,1,,Pass123,student
+CS004,Divya Nair,divya@gmail.com,9876543216,ECE,4,,Pass123,student
+AL001,Amit Kumar,amit@gmail.com,9876543212,CSE,,2022,Pass123,alumni
+AL002,Sneha Rao,sneha@gmail.com,9876543213,CSE,,2021,Pass123,alumni
+AL003,Kiran Reddy,kiran@gmail.com,9876543217,ECE,,2020,Pass123,alumni
+FAC001,Dr. Suresh Kumar,suresh@gmail.com,9876543214,CSE,,,Pass123,faculty
+FAC002,Prof. Meena Iyer,meena@gmail.com,9876543218,ECE,,,Pass123,faculty
